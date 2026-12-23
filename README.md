@@ -3,7 +3,7 @@ This documentation contains the approach and steps needed for VAPT.
 
 ## Project website
 
-Created by **SAIAJRAMILLA**, this project collects learning notes on vulnerability assessment and penetration testing, including manual review, threat modeling, code review, web security topics, and practice-lab setup.
+Created by **SAIRAJ RAMILLA**, this project collects learning notes on vulnerability assessment and penetration testing, including manual review, threat modeling, code review, web security topics, practice-lab setup, and guidance for communicating findings.
 
 Open [index.html](index.html) in a browser to explore the learning portal, workflow diagram, and practice-lab screenshots. The site is static and needs no build step. To preview it through a local web server, run `python -m http.server 8000` from the repository root and visit `http://localhost:8000`.
 

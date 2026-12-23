@@ -133,6 +133,14 @@ h2 { margin-bottom: 0; font-size: clamp(35px, 4vw, 49px); font-weight: 600; line
 .process-figure figcaption { display: flex; justify-content: space-between; gap: 12px; padding-top: 11px; color: var(--muted); font-size: 9px; line-height: 1.5; }
 .process-figure figcaption span:last-child { flex: 0 0 auto; color: var(--green); font-weight: 700; }
 
+.assessment-section { padding: 82px 0 92px; background: var(--paper-dark); }
+.assessment-section .section-heading { margin-bottom: 32px; }
+.assessment-grid { display: grid; grid-template-columns: repeat(4, 1fr); border-top: 1px solid #d5d6cd; border-left: 1px solid #d5d6cd; }
+.assessment-card { min-height: 190px; padding: 19px 17px; border-right: 1px solid #d5d6cd; border-bottom: 1px solid #d5d6cd; background: rgba(255,255,255,.28); }
+.assessment-card > span { color: #91968c; font: 8px var(--font-mono); letter-spacing: .06em; }
+.assessment-card h3 { margin: 24px 0 9px; font: 700 14px var(--font-display); }
+.assessment-card p { margin: 0; color: var(--muted); font-size: 10px; line-height: 1.7; }
+
 .practice-section { background: var(--green); color: white; }
 .practice-inner { display: grid; grid-template-columns: .8fr 1.2fr; gap: 72px; padding-top: 91px; padding-bottom: 94px; }
 .eyebrow-light { color: var(--lime); }
@@ -181,6 +189,17 @@ h2 { margin-bottom: 0; font-size: clamp(35px, 4vw, 49px); font-weight: 600; line
 .library-footer a { font-size: 10px; font-weight: 700; }
 .library-footer a span { padding-left: 7px; color: var(--orange); }
 
+.reporting-section { background: var(--green-dark); color: white; }
+.reporting-inner { display: grid; grid-template-columns: .8fr 1.2fr; gap: 70px; align-items: center; padding-top: 70px; padding-bottom: 72px; }
+.reporting-heading .eyebrow { margin-bottom: 15px; }
+.reporting-heading h2 { font-size: 36px; }
+.reporting-heading h2 span { color: var(--lime); }
+.reporting-heading > p:last-child { max-width: 325px; margin: 16px 0 0; color: rgba(255,255,255,.68); font-size: 11px; line-height: 1.75; }
+.reporting-list { display: grid; grid-template-columns: 1fr 1fr; gap: 0 26px; margin: 0; border-top: 1px solid rgba(255,255,255,.22); }
+.reporting-list > div { min-height: 84px; padding: 15px 0; border-bottom: 1px solid rgba(255,255,255,.22); }
+.reporting-list dt { margin-bottom: 8px; color: var(--lime); font: 8px var(--font-mono); letter-spacing: .06em; }
+.reporting-list dd { margin: 0; color: rgba(255,255,255,.84); font-size: 10px; line-height: 1.6; }
+
 .resources-section { background: #1d2925; color: white; }
 .resources-inner { display: grid; grid-template-columns: 1fr .8fr; align-items: center; gap: 50px; padding-top: 65px; padding-bottom: 67px; }
 .resources-inner h2 { font-size: 34px; }
@@ -209,6 +228,9 @@ h2 { margin-bottom: 0; font-size: clamp(35px, 4vw, 49px); font-weight: 600; line
   .principle-row p { font-size: 9px; }
   .project-overview { grid-template-columns: .85fr 1.15fr; gap: 35px; }
   .overview-facts { gap: 0 16px; }
+  .assessment-grid { grid-template-columns: repeat(2, 1fr); }
+  .reporting-inner { gap: 35px; }
+  .reporting-list { gap: 0 16px; }
   .practice-inner { gap: 35px; }
   .lab-cards { gap: 9px; }
   .lab-card { padding-inline: 15px; }
@@ -248,6 +270,14 @@ h2 { margin-bottom: 0; font-size: clamp(35px, 4vw, 49px); font-weight: 600; line
   .process-section { padding-top: 0; padding-bottom: 68px; }
   .process-layout { grid-template-columns: 1fr; gap: 24px; }
   .process-figure img { max-height: 320px; }
+  .assessment-section { padding: 62px 0 68px; }
+  .assessment-grid { grid-template-columns: 1fr 1fr; }
+  .assessment-card { min-height: 178px; padding: 14px 12px; }
+  .assessment-card h3 { margin-top: 18px; font-size: 12px; }
+  .reporting-inner { grid-template-columns: 1fr; gap: 25px; padding-top: 58px; padding-bottom: 60px; }
+  .reporting-heading h2 { font-size: 31px; }
+  .reporting-list { gap: 0 14px; }
+  .reporting-list > div { min-height: 92px; }
   .practice-inner { grid-template-columns: 1fr; gap: 35px; padding-top: 71px; padding-bottom: 72px; }
   .lab-cards { grid-template-columns: 1fr; gap: 12px; align-items: stretch; }
   .lab-card { min-height: 0; padding: 15px 12px; }

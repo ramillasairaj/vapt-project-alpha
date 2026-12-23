@@ -1,0 +1,256 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#f5f4ef">
+    <meta name="description" content="A practical field guide to web application security testing, responsible lab practice, and vulnerability assessment.">
+    <title>Fieldnotes — Web security, practiced responsibly</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <script src="app.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header">
+      <a class="brand" href="#" aria-label="Fieldnotes home">
+        <span class="brand-mark" aria-hidden="true">F<span>.</span></span>
+        <span>FIELDNOTES<span class="brand-sub">APPSEC / JOURNAL</span></span>
+      </a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav">
+        <span class="sr-only">Toggle navigation</span>
+        <span></span><span></span>
+      </button>
+      <nav class="primary-nav" id="primary-nav" aria-label="Main navigation">
+        <a href="#method">Method</a>
+        <a href="#practice">Practice labs</a>
+        <a href="#library">Field guide</a>
+        <a class="nav-cta" href="#practice">Get started <span aria-hidden="true">↗</span></a>
+      </nav>
+    </header>
+
+    <main id="main">
+      <section class="hero page-wrap">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="status-dot"></span> A FIELD GUIDE FOR CURIOUS DEFENDERS</p>
+          <h1>Know the surface.<br><span>Reduce the risk.</span></h1>
+          <p class="hero-intro">A practical starting point for understanding web application security—from the first assessment question to a safe, isolated practice lab.</p>
+          <div class="hero-actions">
+            <a class="button button-dark" href="#method">Explore the method <span aria-hidden="true">↓</span></a>
+            <a class="text-link" href="#library">Browse the field guide <span aria-hidden="true">↗</span></a>
+          </div>
+          <div class="hero-meta"><span>01 — LEARN</span><span>02 — PRACTICE</span><span>03 — REPORT</span></div>
+        </div>
+        <div class="hero-art" aria-label="Illustration of a protected web application">
+          <div class="art-topline"><span>SECURITY / FIELD NOTES</span><span>VOL. 01</span></div>
+          <div class="orbit orbit-one"></div>
+          <div class="orbit orbit-two"></div>
+          <div class="orbit orbit-three"></div>
+          <div class="art-center">
+            <div class="shield" aria-hidden="true">
+              <svg viewBox="0 0 64 72" fill="none">
+                <path d="M32 4 56 13v19c0 16-10 27-24 36C18 59 8 48 8 32V13L32 4Z" stroke="currentColor" stroke-width="2"/>
+                <path d="m22 35 7 7 14-15" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </div>
+            <span>APPLICATION</span>
+            <strong>Protected by<br>good practice.</strong>
+          </div>
+          <div class="orbit-label label-top">SCOPE FIRST</div>
+          <div class="orbit-label label-right">TEST SAFELY</div>
+          <div class="orbit-label label-bottom">REPORT CLEARLY</div>
+          <div class="art-index">FIG 01 <span>— THE RESPONSIBLE LOOP</span></div>
+        </div>
+      </section>
+
+      <section class="principles" aria-label="Project principles">
+        <div class="page-wrap principle-row">
+          <p>GOOD SECURITY WORK<br><strong>STARTS WITH INTENT.</strong></p>
+          <span class="principle-divider"></span>
+          <p><span class="principle-number">01</span> Authorized scope</p>
+          <p><span class="principle-number">02</span> Isolated practice</p>
+          <p><span class="principle-number">03</span> Useful reporting</p>
+        </div>
+      </section>
+
+      <section class="project-overview page-wrap" aria-labelledby="overview-title">
+        <div class="overview-heading">
+          <p class="eyebrow">PROJECT AT A GLANCE</p>
+          <h2 id="overview-title">A practical guide<br>to <span>web security.</span></h2>
+          <p>Learning notes for vulnerability assessment and penetration testing, with a focus on understanding risk and communicating useful fixes.</p>
+        </div>
+        <dl class="overview-facts">
+          <div><dt>CREATED BY</dt><dd>SAIAJRAMILLA</dd></div>
+          <div><dt>CORE METHODS</dt><dd>Manual review · threat modeling · code review · authorized testing</dd></div>
+          <div><dt>LEARNING PATH</dt><dd>Discover · prepare · assess · validate · report</dd></div>
+          <div><dt>PRACTICE LABS</dt><dd>DVWA · OWASP Broken Web Applications</dd></div>
+        </dl>
+      </section>
+
+      <section class="section page-wrap method-section" id="method">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">01 / THE APPROACH</p>
+            <h2>Think like a tester.<br><span>Work like a professional.</span></h2>
+          </div>
+          <p class="section-note">A clear, repeatable process helps teams find meaningful issues while protecting the systems and people they serve.</p>
+        </div>
+        <div class="method-grid">
+          <article class="method-card">
+            <span class="card-index">01</span>
+            <div class="method-icon icon-scope" aria-hidden="true"><span></span><span></span><span></span></div>
+            <h3>Define the scope</h3>
+            <p>Confirm written permission, systems in scope, testing windows, and actions that are off limits.</p>
+            <a href="README.md">Assessment basics <span aria-hidden="true">↗</span></a>
+          </article>
+          <article class="method-card">
+            <span class="card-index">02</span>
+            <div class="method-icon icon-observe" aria-hidden="true"><span></span><span></span><span></span></div>
+            <h3>Understand the app</h3>
+            <p>Map the application’s behavior and architecture before drawing conclusions about its risk.</p>
+            <a href="Bug%20Bounty%20Notes.md">Reconnaissance notes <span aria-hidden="true">↗</span></a>
+          </article>
+          <article class="method-card">
+            <span class="card-index">03</span>
+            <div class="method-icon icon-report" aria-hidden="true"><span></span><span></span><span></span></div>
+            <h3>Validate &amp; report</h3>
+            <p>Verify findings carefully, explain their impact, and include practical remediation guidance.</p>
+            <a href="Findings.md">Finding notes <span aria-hidden="true">↗</span></a>
+          </article>
+        </div>
+      </section>
+
+      <section class="process-section page-wrap" aria-labelledby="process-title">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">A SIMPLE TESTING FLOW</p>
+            <h2 id="process-title">One clear step<br><span>at a time.</span></h2>
+          </div>
+          <p class="section-note">Use this sequence to stay organized. The diagram is from the project notes; the short version beside it is easier to scan.</p>
+        </div>
+        <div class="process-layout">
+          <ol class="process-steps">
+            <li><span>01</span><div><strong>Agree on scope</strong><p>Get permission and identify exactly what is in scope.</p></div></li>
+            <li><span>02</span><div><strong>Gather context</strong><p>Understand the application, its users, and expected behavior.</p></div></li>
+            <li><span>03</span><div><strong>Assess carefully</strong><p>Review and validate potential issues in the approved environment.</p></div></li>
+            <li><span>04</span><div><strong>Explain the outcome</strong><p>Document impact, evidence, and practical remediation.</p></div></li>
+          </ol>
+          <figure class="process-figure">
+            <a href="assets/flow.png" target="_blank" rel="noopener noreferrer" aria-label="Open the original VAPT flow diagram at full size">
+              <img src="assets/flow.png" alt="Original VAPT flow diagram showing information gathering, testing, assessment, and reporting" loading="lazy">
+            </a>
+            <figcaption><span>Original VAPT workflow from the project notes</span><span>Open full size ↗</span></figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section class="practice-section" id="practice">
+        <div class="page-wrap practice-inner">
+          <div class="practice-copy">
+            <p class="eyebrow eyebrow-light">02 / YOUR PRACTICE SPACE</p>
+            <h2>Learn hands-on.<br><span>Keep it contained.</span></h2>
+            <p>Use intentionally vulnerable applications only in a local or isolated virtual lab that you control. Never test a public system without explicit authorization.</p>
+            <div class="safety-note"><span class="lock-icon" aria-hidden="true">⌑</span><span><strong>Before you begin</strong><br>Use a VM, private network, and lab-only accounts. Keep vulnerable services off the public internet.</span></div>
+          </div>
+          <div class="lab-cards">
+            <article class="lab-card">
+              <div class="lab-card-top"><span class="lab-tag">LOCAL LAB</span><span class="lab-number">LAB / 01</span></div>
+              <h3>DVWA</h3>
+              <p>Set up Damn Vulnerable Web Application locally to study common web security concepts in a deliberately vulnerable environment.</p>
+              <figure class="lab-visual">
+                <img src="assets/dvwasetupdone.png" alt="DVWA homepage displayed from localhost after setup" loading="lazy">
+                <figcaption>Example: DVWA running locally</figcaption>
+              </figure>
+              <div class="access-block">
+                <span>LOCAL ADDRESS · AFTER SETUP</span>
+                <code>http://localhost/dvwa/</code>
+              </div>
+              <a class="lab-link" href="Practice/DVWA.md">Read setup guide <span aria-hidden="true">↗</span></a>
+            </article>
+            <article class="lab-card lab-card-alt">
+              <div class="lab-card-top"><span class="lab-tag">ISOLATED VM</span><span class="lab-number">LAB / 02</span></div>
+              <h3>OWASP BWA</h3>
+              <p>Explore a collection of intentionally vulnerable applications inside a virtual machine on your private lab network.</p>
+              <figure class="lab-visual">
+                <img src="assets/bwapp.png" alt="bWAPP training application portal running in the OWASP BWA lab" loading="lazy">
+                <figcaption>Example: bWAPP inside the practice VM</figcaption>
+              </figure>
+              <div class="access-block">
+                <span>ACCESS</span>
+                <code>Use your VM's private lab address</code>
+              </div>
+              <a class="lab-link" href="Practice/OWASPBWA.md">Read setup guide <span aria-hidden="true">↗</span></a>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section page-wrap library-section" id="library">
+        <div class="section-heading library-heading">
+          <div>
+            <p class="eyebrow">03 / THE FIELD GUIDE</p>
+            <h2>Pick a topic.<br><span>Build your understanding.</span></h2>
+          </div>
+          <label class="search-box">
+            <span class="sr-only">Search security topics</span>
+            <svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="8.5" cy="8.5" r="5.5"></circle><path d="m13 13 4 4"></path></svg>
+            <input id="topic-search" type="search" placeholder="Find a topic..." autocomplete="off">
+            <kbd>/</kbd>
+          </label>
+        </div>
+        <p class="search-status" id="search-status" aria-live="polite"></p>
+        <div class="topic-grid" id="topic-grid">
+          <a class="topic-card" href="Attacks/bac.md" data-search="access control authorization idor permissions">
+            <span class="topic-icon">AC</span><span class="topic-meta">AUTHORIZATION</span><h3>Access control</h3><span class="topic-arrow">↗</span>
+          </a>
+          <a class="topic-card" href="Attacks/XSS.md" data-search="cross site scripting xss output encoding">
+            <span class="topic-icon">X</span><span class="topic-meta">INPUT &amp; OUTPUT</span><h3>Cross-site scripting</h3><span class="topic-arrow">↗</span>
+          </a>
+          <a class="topic-card" href="Attacks/SQLi.md" data-search="sql injection database">
+            <span class="topic-icon">DB</span><span class="topic-meta">DATA HANDLING</span><h3>SQL injection</h3><span class="topic-arrow">↗</span>
+          </a>
+          <a class="topic-card" href="Attacks/csrf.md" data-search="cross site request forgery csrf">
+            <span class="topic-icon">RF</span><span class="topic-meta">REQUEST INTEGRITY</span><h3>Request forgery</h3><span class="topic-arrow">↗</span>
+          </a>
+          <a class="topic-card" href="Attacks/ssrf.md" data-search="server side request forgery ssrf">
+            <span class="topic-icon">SR</span><span class="topic-meta">SERVER REQUESTS</span><h3>Server-side request forgery</h3><span class="topic-arrow">↗</span>
+          </a>
+          <a class="topic-card" href="Attacks/xxe.md" data-search="xml external entity xxe parser">
+            <span class="topic-icon">XML</span><span class="topic-meta">PARSERS</span><h3>XML external entities</h3><span class="topic-arrow">↗</span>
+          </a>
+          <a class="topic-card" href="Attacks/clickjacking.md" data-search="clickjacking interface framing">
+            <span class="topic-icon">UI</span><span class="topic-meta">BROWSER SECURITY</span><h3>Clickjacking</h3><span class="topic-arrow">↗</span>
+          </a>
+          <a class="topic-card" href="Attacks/path.md" data-search="path traversal directory files">
+            <span class="topic-icon">FS</span><span class="topic-meta">FILE HANDLING</span><h3>Path traversal</h3><span class="topic-arrow">↗</span>
+          </a>
+        </div>
+        <p class="no-results" id="no-results" hidden>No topics match that search. Try another keyword.</p>
+        <div class="library-footer"><span>MORE IN THE REPOSITORY</span><a href="Attacks/README.md">Browse all learning notes <span aria-hidden="true">↗</span></a></div>
+      </section>
+
+      <section class="resources-section">
+        <div class="page-wrap resources-inner">
+          <div>
+            <p class="eyebrow eyebrow-light">KEEP LEARNING</p>
+            <h2>Good testing leaves<br><span>things safer than before.</span></h2>
+          </div>
+          <div class="resource-links">
+            <a href="https://owasp.org/www-project-web-security-testing-guide/" target="_blank" rel="noopener noreferrer"><span>OWASP Web Security Testing Guide</span><span aria-hidden="true">↗</span></a>
+            <a href="https://cheatsheetseries.owasp.org/" target="_blank" rel="noopener noreferrer"><span>OWASP Cheat Sheet Series</span><span aria-hidden="true">↗</span></a>
+            <a href="https://github.com/digininja/DVWA" target="_blank" rel="noopener noreferrer"><span>DVWA project &amp; documentation</span><span aria-hidden="true">↗</span></a>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer class="site-footer">
+      <div class="page-wrap footer-inner">
+        <a class="brand brand-footer" href="#"><span class="brand-mark" aria-hidden="true">F<span>.</span></span><span>FIELDNOTES<span class="brand-sub">APPSEC / JOURNAL</span></span></a>
+        <p><strong>Created by SAIAJRAMILLA</strong><br>Learn responsibly. Test only with permission.</p>
+        <a class="back-top" href="#" aria-label="Back to top">BACK TO TOP ↑</a>
+      </div>
+    </footer>
+  </body>
+</html>
